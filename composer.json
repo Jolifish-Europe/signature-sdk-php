@@ -1,0 +1,47 @@
+{
+    "name": "jolifish/signature-sdk",
+    "description": "SDK PHP officiel de l'API Jolifish Signature (signature électronique de PDF).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "signature",
+        "electronic signature",
+        "pdf",
+        "pades",
+        "jolifish"
+    ],
+    "homepage": "https://github.com/Jolifish-Europe/signature-sdk-php",
+    "authors": [
+        {
+            "name": "Jolifish",
+            "homepage": "https://jolifish.eu"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Jolifish-Europe/signature-sdk-php/issues",
+        "source": "https://github.com/Jolifish-Europe/signature-sdk-php",
+        "security": "https://github.com/Jolifish-Europe/signature-sdk-php/security/policy"
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jolifish\\Signature\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Jolifish\\Signature\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable"
+}
